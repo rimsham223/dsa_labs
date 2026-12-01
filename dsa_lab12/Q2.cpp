@@ -4,7 +4,6 @@
  * Section : BSCS-15E
  * Lab 12  - Task 2: Selection Sort Revision
  * Course  : CS - Data Structures and Algorithms
- * Notes   : Written by me. No library sorting functions are used.
  */
 #include <iostream>
 using namespace std;
