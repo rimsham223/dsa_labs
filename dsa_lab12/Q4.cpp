@@ -3,7 +3,6 @@
  * Reg No  : 455080
  * Section : BSCS-15E
  * Lab 12  - Task 4: Quick Sort with Lomuto Partitioning
- * Course  : CS - Data Structures and Algorithms
  */
 #include <iostream>
 using namespace std;
