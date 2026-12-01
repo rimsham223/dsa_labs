@@ -4,7 +4,6 @@
  * Section : BSCS-15E
  * Lab 12  - Task 3: Insertion Sort
  * Course  : CS - Data Structures and Algorithms
- * Notes   : Written by me. No library sorting functions are used.
  *
  * HAND TRACE of {6, 2, 4, 5, 1}  (sorted prefix | rest)
  *  i=1 key=2 : 6>2 shift 6                       -> [2, 6, 4, 5, 1]  (1 cmp, 1 shift)
