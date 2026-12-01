@@ -3,9 +3,7 @@
  * Reg No  : 455080
  * Section : BSCS-15E
  * Lab 12  - Task 1: Bubble Sort Revision (normal + optimized)
- * Course  : CS - Data Structures and Algorithms
- * Notes   : Written by me. No library sorting functions are used.
- */
+ * Course  : CS - Data Structures and Algorithms */
 #include <iostream>
 using namespace std;
 
